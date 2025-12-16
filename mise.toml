@@ -1,0 +1,6 @@
+[tools]
+rust = { version = "1.91", components = "rust-src" }
+cargo = "latest"
+
+[tasks.install]
+run = "cargo install --path . --force"
